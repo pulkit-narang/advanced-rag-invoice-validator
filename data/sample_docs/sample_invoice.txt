@@ -1,0 +1,14 @@
+TAX INVOICE
+Vendor: Acme Office Supplies
+Invoice Number: INV-2026-0091
+Invoice Date: 2026-12-10
+Due Date: 2027-01-09
+PO Number: PO-2026-104
+Currency: INR
+Description                  Quantity   Unit Price   Amount
+Printer paper cartons        10         500.00       5000.00
+Toner cartridges             5          1000.00      5000.00
+Subtotal: INR 10000.00
+GST: INR 1800.00
+Total Amount Due: INR 11800.00
+Payment Terms: Net 30

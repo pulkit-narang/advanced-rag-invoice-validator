@@ -1,0 +1,7 @@
+PURCHASE ORDER
+PO Number: PO-2026-104
+Vendor: Acme Office Supplies
+PO amount: INR 15000.00
+Currency: INR
+Status: Approved
+Description: Office stationery and printer supplies

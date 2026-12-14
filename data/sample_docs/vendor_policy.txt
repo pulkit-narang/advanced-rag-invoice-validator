@@ -1,0 +1,7 @@
+VENDOR INVOICE PROCESSING POLICY
+1. Every invoice must contain a unique invoice number, vendor name, invoice date and purchase order reference.
+2. Invoice subtotal plus applicable tax must equal total, with INR 0.02 rounding tolerance.
+3. Every invoice must reference an approved purchase order.
+4. Invoice total must not exceed the approved PO amount. Exceptions require manual finance approval.
+5. Missing tax details, unreadable values or mismatches require manual review.
+6. Payment terms are Net 30 days unless the PO states otherwise.
